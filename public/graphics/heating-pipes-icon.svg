@@ -1,0 +1,16 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <path d="M15 30 L85 30" stroke="#273F8B" stroke-width="10" stroke-linecap="round" />
+  <path d="M15 50 L85 50" stroke="#273F8B" stroke-width="10" stroke-linecap="round" />
+  <path d="M15 70 L85 70" stroke="#273F8B" stroke-width="10" stroke-linecap="round" />
+  <path d="M15 30 L15 70" stroke="#273F8B" stroke-width="10" stroke-linecap="round" />
+  <path d="M85 30 L85 70" stroke="#273F8B" stroke-width="10" stroke-linecap="round" />
+  <path d="M20 30 L20 70" stroke="#F7941D" stroke-width="4" stroke-linecap="round" />
+  <path d="M80 30 L80 70" stroke="#F7941D" stroke-width="4" stroke-linecap="round" />
+  <path d="M20 50 L80 50" stroke="#F7941D" stroke-width="4" stroke-linecap="round" />
+  <path d="M50 35 L50 45" stroke="#F7941D" stroke-width="4" stroke-linecap="round" />
+  <path d="M50 55 L50 65" stroke="#F7941D" stroke-width="4" stroke-linecap="round" />
+  <path d="M35 50 L35 60" stroke="#F7941D" stroke-width="4" stroke-linecap="round" />
+  <path d="M65 40 L65 50" stroke="#F7941D" stroke-width="4" stroke-linecap="round" />
+  <circle cx="50" cy="50" r="3" fill="#F7941D" />
+  <path d="M10 85 L90 85" stroke="#273F8B" stroke-width="3" />
+</svg>

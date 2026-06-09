@@ -1,0 +1,20 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Keller/Fundament - schlichter Grundriss -->
+  <path d="M15 85 L15 40 L85 40 L85 85 Z" fill="#273F8B" />
+  
+  <!-- Abdichtungsschicht - klar und sachlich -->
+  <path d="M10 40 L90 40" stroke="#F7941D" stroke-width="4" />
+  <path d="M10 40 L10 85" stroke="#F7941D" stroke-width="4" />
+  <path d="M90 40 L90 85" stroke="#F7941D" stroke-width="4" />
+  <path d="M10 85 L90 85" stroke="#F7941D" stroke-width="4" />
+  
+  <!-- Wasserabweisende Schicht - minimalistisch dargestellt -->
+  <path d="M15 45 L85 45" stroke="#F7941D" stroke-width="2" stroke-dasharray="3,2" />
+  <path d="M15 50 L85 50" stroke="#F7941D" stroke-width="2" stroke-dasharray="3,2" />
+  
+  <!-- Erdreich angedeutet -->
+  <path d="M10 85 L10 95 L90 95 L90 85" fill="#F7941D" opacity="0.5" />
+  
+  <!-- Minimales Kellerfenster -->
+  <rect x="45" y="50" width="10" height="6" fill="#F7941D" />
+</svg>
